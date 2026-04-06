@@ -24,5 +24,6 @@ public class EmisionRecibo {
         System.out.println(" -----------------------------------------------");
         System.out.println("                                   Total: " + venta.getTotal());
         System.out.println("______________________________________________");
+        System.out.println("Gracias por su compra");
     }
 }
